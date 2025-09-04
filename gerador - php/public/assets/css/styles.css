@@ -1,0 +1,14 @@
+/* public/assets/css/styles.css */
+body { scroll-behavior: smooth; }
+.form-repeatable {
+  border: 1px dashed #ccc;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+.remove-item {
+  float: right;
+}
+@media print {
+  button { display: none !important; }
+}
